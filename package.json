@@ -1,0 +1,18 @@
+{
+  "name": "tiny-ws-scheduler",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "example": "bun run example:server & bun run example:client",
+    "example:server": "bun run example/server/index.ts",
+    "example:client": "cd example/client && bun i && bun run dev"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
